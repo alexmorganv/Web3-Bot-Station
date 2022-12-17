@@ -1,0 +1,24 @@
+{
+  "name": "chainpulse-bot-station",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small personal Web3 monitoring bot playground.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "lint": "eslint . || echo 'lint not wired yet'",
+    "test": "node tests/monitor.sample.test.js || echo 'tests are just sketches'"
+  },
+  "keywords": [
+    "web3",
+    "bot",
+    "monitoring",
+    "personal-project"
+  ],
+  "author": "Alex Morgan",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "ethers": "^5.7.0"
+  }
+}
