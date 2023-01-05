@@ -14,7 +14,11 @@ async function main() {
   console.log('[chainpulse] starting up');
   console.log(`[chainpulse] using rpc: ${DEFAULT_RPC_URL}`);
 
-  // Placeholder for later: wire up simple block watcher
+  const { BlockWatcher } = require("./blockWatcher");
+
+  const watcher = new BlockWatcher();
+  watcher.start();
+
   try {
     const blockNumber = await provider.getBlockNumber();
     console.log(`[chainpulse] current block: ${blockNumber}`);
