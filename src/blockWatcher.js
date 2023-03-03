@@ -1,8 +1,9 @@
-const { JsonRpcProvider } = require('ethers').providers;
+const { JsonRpcProvider } = require("ethers").providers;
+const { createLogger } = require("./logger");
 const { loadConfig } = require('./config');
 
 class BlockWatcher {
-  constructor(logger = console) {
+  constructor(logger = createLogger("block")) {
     this.logger = logger;
     this.config = loadConfig();
     this.provider = new JsonRpcProvider(this.config.rpcUrl);
