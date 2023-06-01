@@ -8,6 +8,8 @@ function createProvider() {
   return new JsonRpcProvider(DEFAULT_RPC_URL);
 }
 
+const { run } = require("./cli");
+
 async function main() {
   const provider = createProvider();
 
@@ -16,8 +18,7 @@ async function main() {
 
   const { BlockWatcher } = require("./blockWatcher");
 
-  const watcher = new BlockWatcher();
-  watcher.start();
+  run();
 
   try {
     const blockNumber = await provider.getBlockNumber();
