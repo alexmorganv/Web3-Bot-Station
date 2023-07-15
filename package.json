@@ -7,7 +7,7 @@
   "scripts": {
     "start": "node src/index.js",
     "lint": "eslint . || echo 'lint not wired yet'",
-    "test": "node tests/monitor.sample.test.js || echo 'tests are just sketches'"
+    "test": "node tests/monitor.sample.test.js && node tests/logger.sample.test.js || echo 'tests are just sketches'"
   },
   "keywords": [
     "web3",
