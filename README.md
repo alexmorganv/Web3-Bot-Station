@@ -17,3 +17,16 @@ This is **not** production ready and is mostly just a playground for learning an
 
 Very early stage. Things will likely move around a lot and break along the way.
 
+
+## Usage
+
+The project is intentionally bare bones. Rough flow:
+
+1. Copy `.env.example` to `.env` and fill in `RPC_URL`.
+2. Optionally set `WATCHED_ADDRESS` if you want log scans.
+3. Run `npm install` to pull deps.
+4. Run `npm test` to sanity check the tiny samples.
+5. Run `npm start` or `node src/cli.js blocks` while experimenting.
+
+There is no persistence layer or queue here; if something interesting
+happens you will see it in the console and can copy it somewhere else.
